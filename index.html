@@ -1,0 +1,1204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>I-neat | Home</title>
+
+  <!-- Import Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Import Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+   
+   
+   .heat-pill {
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: 310px;
+  height: 36px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  background: #CEFAFE;
+  border-radius: 999999px; /* fully pill shape */
+
+  font-size: 14px;
+  font-weight: 600;
+  color: #0A0A0A;
+
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.05);
+}
+
+.heat-pill i {
+  color: inherit; /* no strong color, stays neutral/heat feel */
+}
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(180deg, #ECFEFF 0%, #FFFFFF 50%, #EFF6FF 100%);
+    }
+
+    /* HEADER */
+    header.nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.8);
+      border-bottom: 1px solid #F3F4F6;
+      padding: 16px 24px;
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo {
+      width: 64px;
+      height: 64px;
+      object-fit: contain;
+      margin-right: 0;
+    }
+
+    .brand h1 {
+      font-size: 22px;
+      margin: 0;
+      color: #0A0A0A;
+      font-weight: 700;
+    }
+
+    .brand p {
+      font-size: 12px;
+      color: #6A7282;
+      margin: 3px 0 0 0;
+    }
+
+    nav.menu a {
+      margin: 0 12px;
+      font-size: 16px;
+      color: #4A5565;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    nav.menu a:hover {
+      color: #2B7FFF;
+    }
+    /* Homepage */
+    main.homepage {
+      background: linear-gradient(180deg, #ECFEFF 0%, #FFFFFF 50%, #EFF6FF 100%);
+      padding: 40px;
+      text-align: center;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    main.homepage h2 {
+      font-size: 52px;
+      margin-bottom: 20px;
+      color: #0A0A0A;
+      font-weight: 700;
+    }
+
+    main.homepage p {
+      font-size: 20px;
+      color: #4A5565;
+      margin-bottom: 40px;
+    }
+
+    /* Heat Meter */
+    .heatmeter {
+      margin: 40px auto;
+      padding: 20px;
+      background: rgba(239, 68, 68, 0.08);
+      border-radius: 24px;
+      width: 600px;
+      height: 250px;
+    }
+
+    .heatmeter h3 {
+      font-family: 'Poppins', sans-serif;
+      font-size: 100px;
+      color: #EF4444;
+      margin: 0;
+      padding: 30px;
+      font-weight: 1000;
+      letter-spacing: 2px;
+    }
+
+    .heatmeter .status {
+      font-size: 16px;
+      text-transform: uppercase;
+      color: #4A5565;
+      margin: 0;
+      font-weight: 600;
+    }
+
+    /* Insights Cards */
+    .insights {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0px 1px 3px rgba(0,0,0,0.1);
+      padding: 20px;
+      width: 200px;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .card h4 {
+      font-size: 32px;
+      margin: 0;
+      color: #0A0A0A;
+      font-weight: 700;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #4A5565;
+      margin: 8px 0 0;
+    }
+
+
+    #coolCount {
+      font-size: 20px;
+      line-height: 1.25;
+      word-break: normal;
+      overflow-wrap: anywhere;
+    }
+
+    #coolLabel {
+      line-height: 1.4;
+    }
+
+    #coolLabel a {
+      color: #2B7FFF;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    #coolLabel a:hover {
+      text-decoration: underline;
+    }
+
+    /* Overview Section */
+    .overview {
+      margin: 60px auto;
+      max-width: 900px;
+      text-align: center;
+    }
+
+    .overview h3 {
+      font-size: 36px;
+      font-weight: 700;
+      color: #0092B8;
+      margin-bottom: 20px;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .overview p {
+      font-size: 18px;
+      color: #4A5565;
+      margin-bottom: 30px;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .overview ul {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      justify-content: space-around;
+      gap: 20px;
+    }
+
+    .overview li {
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+      padding: 20px;
+      flex: 1;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .overview li h4 {
+      font-size: 22px;
+      color: #0A0A0A;
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+
+    .overview li p {
+      font-size: 14px;
+      color: #4A5565;
+    }
+
+    /* Call to Action Button */
+    .cta-btn {
+      display: inline-block;
+      margin-top: 35px;
+      padding: 14px 28px;
+      background: #00B8DB;
+      color: white;
+      text-decoration: none;
+      border-radius: 16px;
+      font-size: 16px;
+      font-weight: 600;
+      transition: background 0.3s ease;
+    }
+
+    .cta-btn:hover {
+      background: #2B7FFF;
+    }
+
+    /* Footer */
+footer {
+  background: #F9FAFB;
+  border-top: 1px solid #F3F4F6;
+  padding: 40px 20px;
+  margin-top: 60px;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Container */
+.footer-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer-logo {
+  width: 80px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  position: relative;
+  left: 10px;   
+}
+
+/* Text */
+.footer-text {
+  text-align: center;
+}
+
+.footer-text h2 {
+  margin: 0;
+  font-size: 24px;
+  color: #0A0A0A;
+}
+
+.footer-text p {
+  margin: 5px 0;
+  font-size: 14px;
+  color: #6A7282;
+}
+  
+
+/* =========================================================
+   RESPONSIVE FIX: phone / tablet / desktop friendly layout
+   ========================================================= */
+html {
+  color-scheme: light;
+  background: linear-gradient(180deg, #ECFEFF 0%, #FFFFFF 50%, #EFF6FF 100%);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-width: 0;
+  overflow-x: hidden;
+  background: linear-gradient(180deg, #ECFEFF 0%, #FFFFFF 50%, #EFF6FF 100%) !important;
+}
+
+img, svg, iframe, video, canvas {
+  max-width: 100%;
+}
+
+* {
+  min-width: 0;
+}
+
+header.nav {
+  gap: 18px;
+}
+
+.brand-group {
+  flex-shrink: 0;
+}
+
+.logo {
+  width: 64px !important;
+  height: 64px !important;
+  object-fit: contain !important;
+  margin-right: 0 !important;
+}
+
+.app-logo {
+  width: 58px;
+  height: 58px;
+  flex-shrink: 0;
+}
+
+.brand p {
+  margin-left: 0 !important;
+  margin-top: 3px !important;
+}
+
+nav.menu {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+nav.menu a {
+  margin: 0 !important;
+  white-space: nowrap;
+}
+
+main,
+.homepage,
+.coolzones {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.hero,
+.cards,
+.who-we-help,
+.sdg,
+.why-matters,
+.features,
+.map,
+.info,
+.overview,
+.risk-wrapper,
+.scenario-wrapper,
+.faq-wrapper,
+.contact-grid,
+.main-grid,
+.top-grid {
+  max-width: 1088px;
+  width: min(100% - 32px, 1088px);
+  box-sizing: border-box;
+}
+
+.card,
+.sdg-card,
+.audience,
+.contact-card,
+.scenario-card,
+.info-box,
+.item,
+.heat-card,
+.alerts-panel,
+.side-panel,
+.form-card,
+.office-card,
+.why-card,
+.tips-card,
+.settings,
+.emergency-card {
+  overflow-wrap: anywhere;
+  word-break: normal;
+  box-sizing: border-box;
+}
+
+.hero-title,
+.main-title,
+.hero h2,
+main.homepage h2,
+.coolzones h2 {
+  font-size: clamp(30px, 6vw, 52px) !important;
+  line-height: 1.15;
+}
+
+.hero p,
+main.homepage p,
+.coolzones p,
+.main-sub,
+.hero-sub {
+  font-size: clamp(14px, 2.7vw, 18px) !important;
+  line-height: 1.7;
+}
+
+.cards,
+.sdg,
+.features,
+.contact-grid,
+.scenario-grid,
+.info-grid,
+.audiences {
+  display: grid;
+  gap: 20px;
+}
+
+.audiences {
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)) !important;
+}
+
+.audience {
+  padding: 18px 12px !important;
+}
+
+.audience h4 {
+  font-size: clamp(15px, 3.6vw, 18px) !important;
+  line-height: 1.2;
+}
+
+.audience p {
+  font-size: clamp(12px, 3vw, 14px) !important;
+  line-height: 1.55;
+}
+
+.cards,
+.sdg,
+.features {
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)) !important;
+}
+
+.contact-grid,
+.info-grid,
+.scenario-grid {
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)) !important;
+}
+
+.overview ul,
+.stats,
+.insights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+}
+
+.overview li,
+.stats .card,
+.insights .card {
+  flex: 1 1 220px;
+  max-width: 300px;
+}
+
+.top-grid,
+.main-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.heat-card,
+.alerts-panel,
+.form-card {
+  flex: 1 1 440px;
+  max-width: 540px;
+  width: auto !important;
+}
+
+.side-panel {
+  flex: 1 1 320px;
+  max-width: 430px;
+  width: auto !important;
+}
+
+.heatmeter {
+  width: min(100%, 600px) !important;
+  height: auto !important;
+}
+
+.map {
+  width: min(100% - 32px, 1180px) !important;
+}
+
+.map-box {
+  height: clamp(320px, 58vh, 480px) !important;
+}
+
+.search-row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.search-row input {
+  flex: 1 1 260px;
+}
+
+.search-btn,
+.location-btn,
+.add-btn {
+  flex: 0 1 auto;
+}
+
+.footer-logo {
+  width: 70px !important;
+  height: 70px !important;
+  object-fit: contain !important;
+  left: 0 !important;
+}
+
+@media (max-width: 900px) {
+  header.nav {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 14px 16px !important;
+  }
+
+  nav.menu {
+    justify-content: center;
+  }
+
+  .hero,
+  .who-we-help,
+  .why-matters,
+  .scenario-wrapper,
+  .risk-wrapper,
+  .faq-wrapper,
+  .map,
+  .info {
+    width: min(100% - 24px, 1088px);
+    padding: 28px 18px !important;
+  }
+
+  .hero {
+    margin-top: 24px !important;
+  }
+
+  .audiences {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .item {
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 560px) {
+  body {
+    font-size: 15px;
+  }
+
+  .heat-pill {
+    display: none !important;
+  }
+
+  main,
+  main.homepage,
+  .coolzones {
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+  }
+
+  .brand h1 {
+    font-size: 20px !important;
+  }
+
+  nav.menu {
+    gap: 8px;
+  }
+
+  nav.menu a {
+    font-size: 13px !important;
+    padding: 6px 8px;
+    border-radius: 999px;
+    background: #F9FAFB;
+  }
+
+  .cards,
+  .sdg,
+  .features,
+  .contact-grid,
+  .scenario-grid,
+  .info-grid,
+  .audiences {
+    grid-template-columns: 1fr !important;
+  }
+
+  .card,
+  .sdg-card,
+  .contact-card,
+  .scenario-card,
+  .heat-card,
+  .alerts-panel,
+  .form-card,
+  .office-card,
+  .why-card,
+  .tips-card,
+  .settings,
+  .emergency-card {
+    padding: 22px 18px !important;
+    border-radius: 20px !important;
+  }
+
+  .who-we-help h3,
+  .scenario-title h2,
+  .risk-title,
+  .faq-title {
+    font-size: 24px !important;
+  }
+
+  .sdg-icon-wrap {
+    width: 86px !important;
+    height: 86px !important;
+  }
+
+  .sdg-icon {
+    width: 68px !important;
+    height: 68px !important;
+  }
+
+  .search-row {
+    flex-direction: column;
+  }
+
+  .search-row input,
+  .search-btn,
+  .location-btn,
+  .add-btn {
+    width: 100% !important;
+  }
+
+  .map-box {
+    height: 360px !important;
+  }
+
+  .item {
+    flex-direction: column;
+  }
+
+  .rating,
+  .rating a {
+    width: 100%;
+    display: block;
+    text-align: center;
+  }
+}
+
+  
+/* Extra lock to prevent forced dark mode layout/color issues */
+:root { color-scheme: light only; }
+body, header.nav, footer, .card, .sdg-card, .who-we-help, .map, .info, .overview li, .contact-card, .form-card, .office-card, .faq-wrapper, .scenario-wrapper, .risk-wrapper, .heat-card, .alerts-panel, .settings, .why-card { forced-color-adjust: none; }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- Navigation -->
+   <div class="heat-pill">
+  <i class="fa-solid fa-fire"></i>
+  <span>I-neat Heat Monitor</span>
+</div>
+
+  <header class="nav">
+    <div class="brand-group">
+      <img src="i-neat_logo.png" class="logo" alt="website logo">
+
+      <div class="brand">
+        <h1>I-neat</h1>
+        <p>Stay Cool, Stay Safe</p>
+      </div>
+    </div>
+
+    <nav class="menu">
+      <a href="index.html" class="active"><i class="fas fa-home"></i> Home</a>
+      <a href="features.html"><i class="fas fa-star"></i> Features</a>
+      <a href="coolzones.html"><i class="fas fa-map-marker-alt"></i> Cool Zones</a>
+      <a href="heatsync.html"><i class="fas fa-fire"></i> Heat-Sync</a>
+      <a href="about.html"><i class="fas fa-info-circle"></i> About</a>
+      <a href="contact.html"> <i class="fas fa-envelope"></i> Contact
+      </a>
+    </nav>
+  </header>
+
+  <!-- Homepage -->
+  <main class="homepage">
+
+    <h2>Your Personal Heat Bodyguard</h2>
+
+    <p>Because a bad day at the office shouldn't end in an Emergency Room</p>
+
+   <!-- Heat Map Section -->
+<section style="margin: 40px auto; max-width: 900px;">
+
+  <!-- Location + Temp Bar -->
+  <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; flex-wrap: wrap; gap: 12px;">
+    <div style="display: flex; align-items: center; gap: 8px;">
+      <i class="fas fa-map-marker-alt" style="color: #EF4444;"></i>
+      <span id="locationLabel" style="font-size: 15px; font-weight: 600; color: #0A0A0A;">Detecting location...</span>
+    </div>
+    <div style="display: flex; align-items: center; gap: 16px;">
+      <div style="background: rgba(239,68,68,0.1); border-radius: 999px; padding: 6px 18px; display: flex; align-items: center; gap: 8px;">
+        <i class="fas fa-thermometer-half" style="color: #EF4444;"></i>
+        <span id="currentTemp" style="font-size: 18px; font-weight: 700; color: #EF4444;">--°C</span>
+        <span id="heatStatus" style="font-size: 13px; font-weight: 600; color: #4A5565; text-transform: uppercase;">Loading</span>
+      </div>
+      <div style="background: rgba(0,184,219,0.1); border-radius: 999px; padding: 6px 18px; display: flex; align-items: center; gap: 8px;">
+        <i class="fas fa-tint" style="color: #00B8DB;"></i>
+        <span id="humidity" style="font-size: 15px; font-weight: 600; color: #00B8DB;">--%</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Map Container -->
+  <div style="position: relative; border-radius: 20px; overflow: hidden; box-shadow: 0px 4px 16px rgba(0,0,0,0.12); border: 2px solid #E5E7EB;">
+    <div id="map"
+     loading="lazy"
+     style="width: 100%; height: 420px; background: #E0F2F7;">
+</div>  
+
+    <!-- Map Legend -->
+<div style="position: absolute; bottom: 16px; left: 16px; background: rgba(255,255,255,0.95); border-radius: 12px; padding: 12px 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); z-index: 1000;">
+  <p style="margin: 0 0 8px; font-size: 12px; font-weight: 700; color: #0A0A0A; text-transform: uppercase;">Map Legend</p>
+  <div style="display: flex; flex-direction: column; gap: 6px;">
+    <div style="display: flex; align-items: center; gap: 8px; font-size: 13px; color: #4A5565;">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" fill="#DC2626" stroke="white" stroke-width="1.2"/><circle cx="12" cy="9" r="3" fill="white"/></svg>
+      You (Your Location)
+    </div>
+    <div style="display: flex; align-items: center; gap: 8px; font-size: 13px; color: #4A5565;">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" fill="#38BDF8" stroke="white" stroke-width="1.2"/><circle cx="12" cy="9" r="3" fill="white"/></svg>
+      Cool Zones (Malls, Cafes, Stores)
+    </div>
+  </div>
+</div>
+
+    <!-- Heat Overlay Badge -->
+    <div id="heatBadge" style="position: absolute; top: 16px; right: 16px; background: rgba(239,68,68,0.92); color: white; border-radius: 12px; padding: 10px 16px; text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,0.15);">
+      <div id="badgeTemp" style="font-size: 28px; font-weight: 800; line-height: 1;">--°C</div>
+      <div id="badgeLabel" style="font-size: 11px; font-weight: 700; text-transform: uppercase; opacity: 0.9; margin-top: 2px;">Loading</div>
+    </div>
+  </div>
+
+  <!-- Insights Cards -->
+  <div style="display: flex; justify-content: center; gap: 16px; margin-top: 24px; flex-wrap: wrap;">
+    <div class="card">
+      <h4 id="peakTemp">--°C</h4>
+      <p>Today's Peak Temperature</p>
+    </div>
+    <div class="card">
+      <h4 id="waterNeeded">--L</h4>
+      <p>Water Needed for Today</p>
+    </div>
+    <div class="card">
+      <h4 id="safeSun">--min</h4>
+      <p>Safe Sun Time Remaining</p>
+    </div>
+    <div class="card">
+      <h4 id="coolCount">--</h4>
+      <p id="coolLabel">Nearest Cool Zone</p>
+    </div>
+  </div>
+
+</section>
+
+<!-- Leaflet Map CSS + JS -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script>
+  let map, userMarker, coolZoneLayer, userPosition, moveLocationButton, nearestMarker;
+  const weatherCache = new Map();
+
+  function initApp() {
+    const fallbackLat = 14.636;
+    const fallbackLon = 121.073;
+    const fallbackLocation = 'Antipolo, PH';
+
+    if (navigator.geolocation) {
+      navigator.geolocation.getCurrentPosition(
+        ({ coords }) => initMap(coords.latitude, coords.longitude, 'Your Location'),
+        () => initMap(fallbackLat, fallbackLon, fallbackLocation),
+        { timeout: 10000 }
+      );
+    } else {
+      initMap(fallbackLat, fallbackLon, fallbackLocation);
+    }
+  }
+
+  function getHeatStatus(temp) {
+    if (temp >= 42) return { label: 'Extreme Danger', color: '#7F1D1D', bg: 'rgba(127,29,29,0.92)' };
+    if (temp >= 38) return { label: 'Danger', color: '#DC2626', bg: 'rgba(220,38,38,0.92)' };
+    if (temp >= 33) return { label: 'High Caution', color: '#EA580C', bg: 'rgba(234,88,12,0.92)' };
+    if (temp >= 28) return { label: 'Caution', color: '#CA8A04', bg: 'rgba(202,138,4,0.92)' };
+    return { label: 'Safe', color: '#16A34A', bg: 'rgba(22,163,74,0.92)' };
+  }
+
+  function calcWater(temp) {
+    if (temp >= 38) return '4.0L';
+    if (temp >= 33) return '3.2L';
+    if (temp >= 28) return '2.5L';
+    return '2.0L';
+  }
+
+  function calcSafeSun(temp) {
+    if (temp >= 42) return '10min';
+    if (temp >= 38) return '25min';
+    if (temp >= 33) return '45min';
+    return '90min';
+  }
+
+  async function fetchWeather(lat, lon) {
+    const cacheKey = `${lat.toFixed(4)},${lon.toFixed(4)}`;
+    if (weatherCache.has(cacheKey)) {
+      updateWeatherDisplay(weatherCache.get(cacheKey));
+      return;
+    }
+
+    try {
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 5000);
+
+      const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current_weather=true&hourly=relativehumidity_2m&daily=temperature_2m_max&timezone=auto`;
+      const res = await fetch(url, { signal: controller.signal });
+      clearTimeout(timeout);
+      const data = await res.json();
+
+      const current = data.current_weather || {};
+      const hourly = data.hourly || {};
+      const daily = data.daily || {};
+
+      let humidity = '--';
+      if (current.time && Array.isArray(hourly.time) && Array.isArray(hourly.relativehumidity_2m)) {
+        const targetHour = current.time.slice(0, 13) + ':00';
+        const idx = hourly.time.indexOf(targetHour);
+        humidity = idx >= 0 ? hourly.relativehumidity_2m[idx] : hourly.relativehumidity_2m[0] ?? '--';
+      }
+
+      const temp = Math.round(current.temperature ?? 0);
+      const peak = Math.round(daily.temperature_2m_max?.[0] ?? temp);
+      const weatherData = { temp, humidity, peak };
+      weatherCache.set(cacheKey, weatherData);
+      updateWeatherDisplay(weatherData);
+    } catch (e) {
+      const fallbackTemp = 34;
+      const status = getHeatStatus(fallbackTemp);
+      document.getElementById('currentTemp').textContent = fallbackTemp + '°C*';
+      document.getElementById('currentTemp').style.color = status.color;
+      document.getElementById('heatStatus').textContent = status.label;
+      document.getElementById('humidity').textContent = '72%';
+      document.getElementById('badgeTemp').textContent = fallbackTemp + '°C';
+      document.getElementById('badgeLabel').textContent = status.label;
+      document.getElementById('heatBadge').style.background = status.bg;
+      document.getElementById('peakTemp').textContent = '37°C';
+      document.getElementById('waterNeeded').textContent = calcWater(fallbackTemp);
+      document.getElementById('safeSun').textContent = calcSafeSun(fallbackTemp);
+      saveTempToStorage(fallbackTemp);
+      console.warn('Weather API failed, using fallback values', e);
+    }
+  }
+
+  function saveTempToStorage(temp) {
+    try {
+      localStorage.setItem('ineat_temp', String(temp));
+    } catch (e) {
+      console.warn('Unable to save temperature in localStorage', e);
+    }
+  }
+
+  function updateWeatherDisplay({ temp, humidity, peak }) {
+    const status = getHeatStatus(temp);
+    document.getElementById('currentTemp').textContent = `${temp}°C`;
+    document.getElementById('currentTemp').style.color = status.color;
+    document.getElementById('heatStatus').textContent = status.label;
+    document.getElementById('humidity').textContent = `${humidity}%`;
+    document.getElementById('badgeTemp').textContent = `${temp}°C`;
+    document.getElementById('badgeLabel').textContent = status.label;
+    document.getElementById('heatBadge').style.background = status.bg;
+    document.getElementById('peakTemp').textContent = `${peak}°C`;
+    document.getElementById('waterNeeded').textContent = calcWater(temp);
+    document.getElementById('safeSun').textContent = calcSafeSun(temp);
+    saveTempToStorage(temp);
+  }
+
+  function initMap(lat, lon, cityName) {
+    document.getElementById('locationLabel').textContent = cityName || 'Your Location';
+
+    userPosition = L.latLng(lat, lon);
+    map = L.map('map', {
+      zoomControl: true,
+      scrollWheelZoom: true,
+      doubleClickZoom: true,
+      dragging: true,
+      touchZoom: true,
+      preferCanvas: true
+    }).setView(userPosition, 14);
+
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '© OpenStreetMap contributors',
+      maxZoom: 19
+    }).addTo(map);
+
+    const userIcon = L.divIcon({
+      html: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" height="36">
+        <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" fill="#DC2626" stroke="white" stroke-width="1.2"/>
+        <circle cx="12" cy="9" r="3" fill="white"/>
+      </svg>`,
+      iconSize: [36, 36],
+      iconAnchor: [18, 36],
+      popupAnchor: [0, -36],
+      className: ''
+    });
+
+    userMarker = L.marker(userPosition, { icon: userIcon }).addTo(map)
+      .bindPopup('<strong style="font-family:Poppins;">You are here</strong>').openPopup();
+
+    coolZoneLayer = L.layerGroup().addTo(map);
+    moveLocationButton = createReturnToMeControl();
+    moveLocationButton.addTo(map);
+    updateReturnButtonVisibility();
+
+    map.on('moveend', () => {
+      const center = map.getCenter();
+      fetchCoolZones(center.lat, center.lng);
+      updateReturnButtonVisibility();
+    });
+
+    Promise.all([fetchWeather(lat, lon), fetchCoolZones(lat, lon)]);
+  }
+
+  function escapeHTML(value) {
+    return String(value ?? '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#039;');
+  }
+
+  function getCoolZoneType(tags = {}) {
+    if (tags.amenity === 'cafe') return 'Cafe';
+    if (tags.amenity === 'restaurant') return 'Restaurant';
+    if (tags.amenity === 'fast_food') return 'Fast Food';
+    if (tags.shop === 'mall') return 'Mall';
+    if (tags.shop === 'convenience') return 'Convenience Store';
+    return 'Cool Zone';
+  }
+
+  function getElementLatLng(el) {
+    const lat = el.lat ?? el.center?.lat;
+    const lon = el.lon ?? el.center?.lon;
+    if (typeof lat !== 'number' || typeof lon !== 'number') return null;
+    return L.latLng(lat, lon);
+  }
+
+  async function fetchCoolZones(lat, lon) {
+    const coolIcon = L.divIcon({
+      html: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="30" height="30">
+        <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" fill="#38BDF8" stroke="white" stroke-width="1.2"/>
+        <circle cx="12" cy="9" r="3" fill="white"/>
+      </svg>`,
+      iconSize: [30, 30],
+      iconAnchor: [15, 30],
+      popupAnchor: [0, -30],
+      className: ''
+    });
+
+    coolZoneLayer.clearLayers();
+    if (nearestMarker) {
+      nearestMarker.remove();
+      nearestMarker = null;
+    }
+
+    document.getElementById('coolCount').textContent = 'Searching...';
+    document.getElementById('coolLabel').textContent = 'Finding nearest cafe, restaurant, mall, or convenience store';
+
+    try {
+      /*
+        This searches OpenStreetMap through Overpass.
+        It checks nodes, ways, and relations, because malls/restaurants are often saved as building shapes instead of simple pins.
+      */
+      const query = `
+        [out:json][timeout:20];
+        (
+          node["amenity"~"^(cafe|restaurant|fast_food)$"](around:3000,${lat},${lon});
+          way["amenity"~"^(cafe|restaurant|fast_food)$"](around:3000,${lat},${lon});
+          relation["amenity"~"^(cafe|restaurant|fast_food)$"](around:3000,${lat},${lon});
+
+          node["shop"~"^(convenience|mall)$"](around:3000,${lat},${lon});
+          way["shop"~"^(convenience|mall)$"](around:3000,${lat},${lon});
+          relation["shop"~"^(convenience|mall)$"](around:3000,${lat},${lon});
+        );
+        out center tags 80;
+      `;
+
+      const res = await fetch('https://overpass-api.de/api/interpreter', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: 'data=' + encodeURIComponent(query)
+      });
+
+      if (!res.ok) throw new Error('Overpass request failed');
+
+      const data = await res.json();
+      const elements = (Array.isArray(data.elements) ? data.elements : [])
+        .map(el => ({ ...el, point: getElementLatLng(el) }))
+        .filter(el => el.point);
+
+      if (!elements.length) {
+        document.getElementById('coolCount').textContent = 'No cool zone found';
+        document.getElementById('coolLabel').textContent = 'Try moving the map or zooming out';
+        return;
+      }
+
+      const searchPoint = L.latLng(lat, lon);
+      const nearest = elements.reduce((best, el) => {
+        const dist = searchPoint.distanceTo(el.point);
+        if (!best || dist < best.dist) return { el, dist };
+        return best;
+      }, null);
+
+      elements.slice(0, 40).forEach(el => {
+        const tags = el.tags || {};
+        const type = getCoolZoneType(tags);
+        const name = tags.name || type;
+        const distance = Math.round(searchPoint.distanceTo(el.point));
+        const distanceText = distance >= 1000 ? `${(distance / 1000).toFixed(1)} km` : `${distance} m`;
+
+        L.marker(el.point, { icon: coolIcon }).addTo(coolZoneLayer)
+          .bindPopup(`
+            <div style="font-family:Poppins,sans-serif; font-size:13px;">
+              <strong>${escapeHTML(name)}</strong><br>
+              ${escapeHTML(type)} • ${escapeHTML(distanceText)}
+            </div>
+          `);
+      });
+
+      if (nearest) {
+        const tags = nearest.el.tags || {};
+        const type = getCoolZoneType(tags);
+        const nearestName = tags.name || type;
+        const distText = nearest.dist >= 1000 ? `${(nearest.dist / 1000).toFixed(1)} km` : `${Math.round(nearest.dist)} m`;
+        const directionsUrl = `https://www.google.com/maps/dir/?api=1&destination=${nearest.el.point.lat},${nearest.el.point.lng}`;
+
+        document.getElementById('coolCount').textContent = nearestName;
+        document.getElementById('coolLabel').innerHTML = `${type} • ${distText}<br><a href="${directionsUrl}" target="_blank" rel="noopener">Get Directions</a>`;
+
+        nearestMarker = L.circleMarker(nearest.el.point, {
+          radius: 13,
+          color: '#10B981',
+          weight: 4,
+          fillColor: '#A7F3D0',
+          fillOpacity: 0.7
+        }).addTo(coolZoneLayer).bindPopup(`
+          <div style="font-family:Poppins,sans-serif; font-size:13px;">
+            <strong>Nearest Cool Zone</strong><br>
+            ${escapeHTML(nearestName)}<br>
+            ${escapeHTML(type)} • ${escapeHTML(distText)}<br>
+            <a href="${directionsUrl}" target="_blank" rel="noopener">Open directions</a>
+          </div>
+        `).openPopup();
+      }
+    } catch (e) {
+      console.warn('Cool zones failed', e);
+      document.getElementById('coolCount').textContent = 'Unable to load';
+      document.getElementById('coolLabel').textContent = 'The online map service may be busy. Try again later.';
+    }
+  }
+
+  function createReturnToMeControl() {
+    const control = L.Control.extend({
+      onAdd: () => {
+        const container = L.DomUtil.create('div', 'leaflet-bar leaflet-control leaflet-control-custom');
+        container.style.background = 'white';
+        container.style.padding = '6px';
+        container.style.borderRadius = '8px';
+        container.style.boxShadow = '0 2px 8px rgba(0,0,0,0.15)';
+        container.style.cursor = 'pointer';
+        container.style.display = 'none';
+        container.title = 'Return to your location';
+        container.innerHTML = '📍 My Location';
+        container.onclick = () => {
+          if (userPosition) {
+            map.panTo(userPosition);
+            updateReturnButtonVisibility();
+          }
+        };
+        moveLocationButton = container;
+        return container;
+      }
+    });
+    return new control({ position: 'topright' });
+  }
+
+  function updateReturnButtonVisibility() {
+    if (!moveLocationButton || !userPosition || !map) return;
+    const center = map.getCenter();
+    const distance = center.distanceTo(userPosition);
+    moveLocationButton.style.display = distance > 200 ? 'block' : 'none';
+  }
+
+  document.addEventListener('DOMContentLoaded', initApp);
+</script>
+
+    <!-- Overview Section -->
+    <section class="overview">
+
+      <h3>Why I-neat Matters</h3>
+
+      <p>
+        Our smart features transform raw heat data into life-saving insights
+        to help people stay protected during extreme weather conditions.
+      </p>
+
+      <ul>
+        <li>
+          <h4>Heat Alerts</h4>
+          <p>Get notified when temperatures reach dangerous levels.</p>
+        </li>
+
+        <li>
+          <h4>Cool Zones</h4>
+          <p>Find nearby cooling stations and safe locations instantly.</p>
+        </li>
+
+        <li>
+          <h4>Hydration Guide</h4>
+          <p>Track your recommended water intake every day.</p>
+        </li>
+      </ul>
+
+      <!-- Call To Action Button -->
+      <a href="features.html" class="cta-btn">
+        Explore Features
+      </a>
+
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+
+    <div class="footer-container">
+
+      <img src="i-neat_logo.png" class="footer-logo">
+
+      <div class="footer-text">
+        <h2>I-neat</h2>
+        <p>Stay Cool, Stay Safe</p>
+        <p>Turning the heat into data you can act on</p>
+      </div>
+
+    </div>
+
+  </footer>
+
+</body>
+</html>
